@@ -1,4 +1,4 @@
-const CACHE_NAME = "haru-pink-v9";
+const CACHE_NAME = "haru-pink-v10";
 const PRECACHE_URLS = ["./", "./index.html", "./manifest.json", "./icon-192.png", "./icon-512.png"];
 self.addEventListener("install", (e) => {
   e.waitUntil(caches.open(CACHE_NAME).then((c) => c.addAll(PRECACHE_URLS)).then(() => self.skipWaiting()).catch(() => self.skipWaiting()));
